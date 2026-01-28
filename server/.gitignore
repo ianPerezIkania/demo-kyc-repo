@@ -1,0 +1,23 @@
+# Dependencies
+node_modules
+
+# Production
+dist
+build
+
+# Environment variables
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+sumsub_responses.md
+
+# Downloaded content
+downloads/
+
+# Misc
+.DS_Store
